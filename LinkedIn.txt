@@ -1,0 +1,13 @@
+HEADLINE
+Software Developer | Odoo ERP | Python & Django | Full-Stack Development | AI & Automation
+
+ABOUT
+I work on Odoo ERP solutions, Python and Django applications, full-stack development and AI-based automation. I enjoy building software that connects business requirements with practical engineering, from business workflows and backend services to integrations and web applications.
+
+My portfolio includes selected ERP demonstrations and Django projects, covering procurement, finance, CRM, inventory, business integrations and e-invoicing. I will be adding more full-stack and AI case studies as they are published.
+
+Portfolio: https://abdulahadharoon33.github.io/
+GitHub: https://github.com/abdulahadharoon33
+
+FEATURED
+After the website is live, add it to your LinkedIn Featured section. Use the title: Abdul Ahad Haroon | Software Development Portfolio.

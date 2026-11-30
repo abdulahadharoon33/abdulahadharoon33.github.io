@@ -21,7 +21,7 @@ while True:
             continue
         topics = set(r.get('topics', []))
         category = next((c for t,c in [('ai','AI'),('django','Django'),('full-stack','Full-stack'),('integration','Integrations'),('odoo','ERP')] if t in topics), 'Other')
-        repos[r['name']] = {'description': r.get('description'), 'language': r.get('language'), 'pushedAt': r.get('pushed_at'), 'optIn': 'portfolio' in topics, 'category': category}
+        repos[r['name']] = {'description': r.get('description'), 'language': r.get('language'), 'pushedAt': r.get('pushed_at'), 'stars': r.get('stargazers_count'), 'forks': r.get('forks_count'), 'optIn': 'portfolio' in topics, 'category': category}
     if len(rows) < 100:
         break
     page += 1

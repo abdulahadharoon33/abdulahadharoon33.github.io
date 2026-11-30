@@ -27,6 +27,7 @@ jobs:
           node --check site/catalog.js
           node --check site/github-data.js
           node --check site/app.js
+          node --check site/upgrade.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

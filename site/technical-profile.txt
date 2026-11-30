@@ -1,0 +1,18 @@
+ABDUL AHAD HAROON — SOFTWARE DEVELOPER
+Odoo ERP | Python & Django | Full-stack | AI-based automation
+
+Focus: business applications, backend systems, integration and workflow automation.
+Selected public projects: ProcureSight, LeadFlow, LedgerGuard, Franchise Operations,
+BridgeWorks, StockPilot, CampusFlow, Commerce Sync, TaxBridge AE, Workflow Toolkit,
+Blog Publisher API, Task Manager and Django Polls Lab.
+
+The ERP demonstrations are reconstructed examples with fictional data where noted
+in the portfolio. Original project timelines are supplied by the developer and
+are separate from GitHub publication dates. Additional AI and full-stack case
+studies can be published later.
+
+Portfolio: https://abdulahadharoon33.github.io/
+GitHub: https://github.com/abdulahadharoon33
+Email: abdulahadharoon33@gmail.com
+
+This is a technical profile summary, not a verified employment history or CV.
